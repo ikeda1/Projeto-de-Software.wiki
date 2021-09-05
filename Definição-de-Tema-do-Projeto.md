@@ -1,6 +1,6 @@
 # Proposta de Projeto
 ## **Tema 1**: 
-- Devido às limitações impostas pela pandemia, criamos a plataforma "iHome" para que você contrate serviços de forma prática e sem sair da segurança de sua casa, como por exemplo, serviços de beleza como manicure e cabelereiro, serviços domésticos como eletricista, encanador, faxineira, serviços relacionados à saúde e exercício físico como personal trainer ou de alimentação como chefs particulares e nutricionistas.
+- Devido às limitações impostas pela pandemia, criamos a plataforma "iParty" para que você contrate serviços para fazer reuniões, festas e outras ocasiões de forma prática e sem sair da segurança de sua casa, como por exemplo, contratar um chef particular, serviço de garçons, barman.
 
 ## **Descrição**:
 - O contratante irá verificar as informações do contratado (custos, serviço a ser oferecido, disponibilidade, avaliações de outros usuários)
