@@ -1,4 +1,4 @@
-[Link para o vídeo]()
+[Link para o vídeo](https://youtu.be/g6CdsqCHCoU)
 
 Link para o layout do cliente: [Clique Aqui](https://www.figma.com/file/U585pFmV8zH9l5oRZmHktJ/Cliente?node-id=0%3A1)
 
