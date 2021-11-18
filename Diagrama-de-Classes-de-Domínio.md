@@ -1,1 +1,1 @@
-![Diagrama de Classe de Domínio](https://raw.githubusercontent.com/ikeda1/Projeto-de-Software/main/use_case_diagram.png)
+![Diagrama de Classe de Domínio](https://raw.githubusercontent.com/ikeda1/Projeto-de-Software/main/domain_class_diagram.png)
