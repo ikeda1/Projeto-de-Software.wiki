@@ -1,1 +1,5 @@
-![Diagrama de Sequencia](https://user-images.githubusercontent.com/64491246/138537170-4c2c1a39-ce0d-4aeb-8afa-0ea0c2236b6a.png)
+# Inicial - Realizar Pedido
+![Inicial - Realizar Pedido](https://github.com/ikeda1/Projeto-de-Software/blob/main/inicial_realizar_pedido.png)
+
+# Inicial - Confirmar Pedido
+![Inicial - Confirmar Pedido](https://github.com/ikeda1/Projeto-de-Software/blob/main/inicial_confirmar_pedido.png)
