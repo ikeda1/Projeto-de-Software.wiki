@@ -1,0 +1,1 @@
+![Diagrama de Classe](https://github.com/ikeda1/Projeto-de-Software/blob/main/class_diagram.png)
